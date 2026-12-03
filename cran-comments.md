@@ -3,9 +3,14 @@ through LinkingTo. The package is intentionally minimal and fully developed
 for this purpose. The exported openpbr_version() function is included for
 testing the bundled library and reporting its supported material model version.
 
+## DESCRIPTION formatting
+
+The title and description refer to the OpenPBR Surface shading model by
+name. C++ is unquoted, following the usage in Rcpp and cpp11 on CRAN.
+
 ## Bundled code attribution
 
-All 51 bundled headers match Adobe's openpbr-bsdf revision
+All 51 bundled headers match Adobe's OpenPBR implementation at revision
 `c91aad1d1ce1693e803f039d7c92c2965c4eb013` byte for byte. The history of those
 files identifies Peter Kutz, Julien Guertault (virtualzavie), and Yining Karl Li.
 They are listed as contributors in Authors@R, along with Tizian Zeltner,

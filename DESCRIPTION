@@ -20,8 +20,8 @@ Authors@R: c(
         comment = "Sheen implementation and lookup table"),
     person("Matt Jen-Yuan", "Chiang", role = "ctb",
         comment = "Sheen implementation and lookup table"))
-Description: Provides C++ headers from Adobe's 'openpbr-bsdf' implementation
-    of the OpenPBR Surface shading model for physically based rendering
+Description: Provides C++ headers for Adobe's implementation of the OpenPBR
+    Surface shading model for physically based rendering
     <https://academysoftwarefoundation.github.io/OpenPBR/>. The model combines
     diffuse reflection, metals, transparent dielectrics, coatings, fuzz, and
     subsurface scattering in a layered material. The headers support scattering
