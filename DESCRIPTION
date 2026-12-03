@@ -1,6 +1,6 @@
 Package: openpbr
 Type: Package
-Title: Headers for the OpenPBR Surface Shading Model
+Title: Headers for the 'OpenPBR' Surface Shading Model
 Version: 1.1.1-0
 Authors@R: c(
     person("Tyler", "Morgan-Wall", email = "tylermw@gmail.com",
@@ -20,12 +20,11 @@ Authors@R: c(
         comment = "Sheen implementation and lookup table"),
     person("Matt Jen-Yuan", "Chiang", role = "ctb",
         comment = "Sheen implementation and lookup table"))
-Description: Provides C++ headers for Adobe's implementation of the OpenPBR
-    Surface shading model for physically based rendering
-    <https://academysoftwarefoundation.github.io/OpenPBR/>. The model combines
-    diffuse reflection, metals, transparent dielectrics, coatings, fuzz, and
-    subsurface scattering in a layered material. The headers support scattering
-    evaluation and importance sampling.
+Description: Provides C++ headers from Adobe for the 'OpenPBR' surface shading
+    model described by Andersson et al. (2025) <doi:10.1145/3744199.3744632>.
+    The model combines diffuse reflection, metals, transparent dielectrics,
+    coatings, fuzz, and subsurface scattering in a layered material. The headers
+    support scattering evaluation and importance sampling.
 License: Apache License (== 2.0)
 Copyright: file inst/COPYRIGHTS
 URL: https://github.com/tylermorganwall/openpbr

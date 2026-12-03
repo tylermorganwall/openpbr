@@ -5,8 +5,9 @@ testing the bundled library and reporting its supported material model version.
 
 ## DESCRIPTION formatting
 
-The title and description refer to the OpenPBR Surface shading model by
-name. C++ is unquoted, following the usage in Rcpp and cpp11 on CRAN.
+The title and description now single-quote 'OpenPBR'. The description credits
+Adobe without using a possessive and cites the paper describing the model:
+Andersson et al. (2025) <doi:10.1145/3744199.3744632>. C++ remains unquoted.
 
 ## Bundled code attribution
 
