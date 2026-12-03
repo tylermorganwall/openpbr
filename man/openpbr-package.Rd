@@ -24,5 +24,8 @@ below for API details.
 \url{https://github.com/adobe/openpbr-bsdf}
 \url{https://academysoftwarefoundation.github.io/OpenPBR/}
 }
-\author{Adobe (BSDF implementation); Tyler Morgan-Wall (R packaging).}
+\author{
+Tyler Morgan-Wall (R packaging). See \file{COPYRIGHTS} for attribution of the
+bundled implementation.
+}
 \keyword{package}

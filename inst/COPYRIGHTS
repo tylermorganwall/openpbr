@@ -4,9 +4,19 @@ License: Apache License, Version 2.0
 URL: https://github.com/adobe/openpbr-bsdf
 Revision: c91aad1d1ce1693e803f039d7c92c2965c4eb013
 OpenPBR model version: 1.1.1
-The fuzz implementation retains its upstream attribution to Tizian Zeltner,
-Brent Burley, and Matt Jen-Yuan Chiang's Apache-2.0 LTC sheen implementation.
+Contributors to the bundled headers: Peter Kutz, Julien Guertault
+(virtualzavie), and Yining Karl Li.
+
+Files: include/openpbr/impl/openpbr_fuzz_lobe.h,
+       include/openpbr/impl/data/openpbr_ltc_array.h
+The fuzz implementation and lookup table include material derived from the
+linearly transformed cosine sheen implementation by Tizian Zeltner,
+Brent Burley, and Matt Jen-Yuan Chiang.
+License: Apache License, Version 2.0
+URL: https://github.com/tizian/ltc-sheen
 
 Files: R package metadata, documentation, tests, R/version.R, and src/*
 Copyright: 2026 Tyler Morgan-Wall
 License: Apache License, Version 2.0
+
+A copy of the Apache License, Version 2.0, is in licenses/Apache-2.0.
