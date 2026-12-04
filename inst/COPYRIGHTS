@@ -18,5 +18,3 @@ URL: https://github.com/tizian/ltc-sheen
 Files: R package metadata, documentation, tests, R/version.R, and src/*
 Copyright: 2026 Tyler Morgan-Wall
 License: Apache License, Version 2.0
-
-A copy of the Apache License, Version 2.0, is in licenses/Apache-2.0.
