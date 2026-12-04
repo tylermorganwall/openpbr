@@ -1,7 +1,7 @@
 Package: openpbr
 Type: Package
 Title: Headers for the 'OpenPBR' Surface Shading Model
-Version: 1.1.1-0
+Version: 1.1.1-1
 Authors@R: c(
     person("Tyler", "Morgan-Wall", email = "tylermw@gmail.com",
         role = c("aut", "cre", "cph"),
