@@ -51,6 +51,17 @@ The pinned upstream revision and copyright attributions are recorded in
 Compile-and-run tests use R's native interface to exercise the installed
 headers, BSDF evaluation, sampling, and embedded lookup tables.
 
+## Test coverage
+
+Open the latest successful [Coverage run](https://github.com/tylermorganwall/openpbr/actions/workflows/coverage.yaml)
+and download the **coverage-report** artifact. Extract the ZIP and open
+`index.html`; the archive includes the coverage badge (`coverage.svg`) and the
+assets used by the report.
+
+The report covers the R interface and the portions of the OpenPBR headers
+compiled into the package DLL. The separate downstream-header smoke test also
+runs; its separately compiled code is outside this coverage figure.
+
 ## Latest source build
 
 [Download the latest successful main source build](https://github.com/tylermorganwall/openpbr/releases/tag/source-main).
